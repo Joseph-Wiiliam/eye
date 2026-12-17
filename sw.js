@@ -1,10 +1,11 @@
-const CACHE_NAME = "al-ain-pwa-v1";
+const CACHE_NAME = "the-watcher-pwa-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
+  "./icons/icon-512-maskable.png"
 ];
 
 self.addEventListener("install", (event) => {

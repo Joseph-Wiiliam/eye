@@ -1,8 +1,8 @@
 {
   "id": "./",
   "name": "THE WATCHER",
-  "short_name": "THE WATCHER" ,
-  "description": "تجربة العين التفاعلية بأسلوب Pixel Art.",
+  "short_name": "THE WATCHER",
+  "description": "An interactive horror eye experience in Pixel Art style.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
@@ -23,6 +23,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
