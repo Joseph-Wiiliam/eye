@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "العين",
-  "short_name": "العين",
+  "name": "THE WATCHER",
+  "short_name": "THE WATCHER" ,
   "description": "تجربة العين التفاعلية بأسلوب Pixel Art.",
   "lang": "ar",
   "dir": "rtl",
@@ -23,12 +23,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "./icons/icon-512-maskable.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
